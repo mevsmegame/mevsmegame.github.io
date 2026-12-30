@@ -2,110 +2,247 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MEvsME | سياسة الخصوصية | Privacy Policy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MEvsME</title>
+<meta name="description" content="MEvsME: كل حركة تسويها ترجع لك وحش. Every move you make comes back as a monster.">
+<meta name="theme-color" content="#62ecc6">
+<link rel="icon" href="img/me.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;700;800&display=swap">
 <style>
-:root{color-scheme:light}body{margin:0 auto;max-width:720px;padding:28px 20px 72px;font:17px/1.85 Tahoma,"Segoe UI",Arial,sans-serif;color:#1d1836;background:#fff}
-h1{font-size:29px;line-height:1.35;margin:6px 0}h2{font-size:20px;line-height:1.45;margin:30px 0 6px}p{margin:0 0 12px}ul{margin:0 0 12px;padding-inline-start:24px}li{margin-bottom:6px}a{color:#4a2bb5}.d{color:#5a5474}.sw{text-align:end;margin:0}.sw a{display:inline-block;padding:8px 0}
-.t{overflow-x:auto;margin:0 0 14px}table{border-collapse:collapse;width:100%;min-width:520px;font-size:16px;line-height:1.6}th,td{border-bottom:1px solid #d9d5e8;padding:9px 10px;text-align:start;vertical-align:top}th{background:#f3f0fb}
-section+section{border-top:2px solid #d9d5e8;margin-top:52px;padding-top:12px}
+:root{--you:#62ecc6;--it:#c4101f;--gold:#ffc400;--orange:#ff7a1a;--ink:#17101c;--paper:#fff;--g:max(5.5vw,22px)}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--ink);font:500 19px/1.7 Tajawal,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lalezar,Tajawal,sans-serif;font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,84px)}p{margin:0;text-wrap:pretty}img{display:block;max-width:100%}a{color:inherit}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none;padding:0}
+:focus-visible{outline:4px solid #fff;outline-offset:3px;box-shadow:0 0 0 8px var(--ink)}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}[hidden]{display:none!important}
+.in{max-width:1180px;margin:0 auto;padding-inline:var(--g)}
+nav{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff;padding-top:env(safe-area-inset-top)}nav .in{display:flex;align-items:center;gap:6px 26px;min-height:64px}
+nav .home{margin-inline-end:auto;padding:8px 0}nav .home img{height:44px;width:auto}nav a:not(.home){text-decoration:none;font-weight:700;min-height:44px;display:grid;align-items:center}nav a:not(.home):hover{color:var(--gold)}
+#lang{background:#fff;color:var(--ink);font-weight:800;border-radius:999px;min-height:42px;padding:3px 18px 0}#lang:hover{background:var(--gold)}
+@media(max-width:700px){nav a.far:not(.home){display:none}nav .in{gap:6px 16px}}
+/* النصين */
+#top{position:relative;height:min(calc(100svh - 64px),820px);min-height:560px;overflow:hidden;background:linear-gradient(to left,var(--you) 50%,var(--it) 0);touch-action:pan-y;isolation:isolate}
+html[dir=ltr] #top{background:linear-gradient(to right,var(--you) 50%,var(--it) 0)}
+#play{position:absolute;inset:0;width:100%;height:100%}
+#top h1{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;align-items:center;font-size:clamp(38px,8.2vw,124px);line-height:.98;pointer-events:none}
+#top h1 span span{display:block}#top h1>span{display:contents}html[lang=ar] #top h1 .en,html[lang=en] #top h1 .ar{display:none}
+#top .a,#top .b{padding-inline:var(--g)}#top .a{padding-inline-end:clamp(120px,17vw,250px);color:var(--ink)}#top .b{padding-inline-start:clamp(120px,17vw,250px);color:#fff;text-align:end}
+.face{position:absolute;left:50%;top:50%;width:clamp(230px,31vw,440px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.face div{position:absolute;inset:0;overflow:hidden}.face .y{clip-path:inset(0 0 0 50%)}.face .m{clip-path:inset(-30% 50% -30% -40%);overflow:visible}html[dir=ltr] .face .y{clip-path:inset(0 50% 0 0)}html[dir=ltr] .face .m{clip-path:inset(-30% -40% -30% 50%)}
+.face img{width:100%;height:100%}.face .y img{transform:scale(1.1) translateY(1%)}.face .m img{transform:scale(1.2) translateY(-1%)}html[dir=rtl] .face img{}
+.crack{position:absolute;left:50%;top:0;height:100%;width:40px;transform:translateX(-50%);pointer-events:none}
+.soon{position:absolute;left:50%;bottom:max(26px,4vh);transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:800;font-size:clamp(16px,1.6vw,20px);border-radius:999px;padding:12px 26px 9px;white-space:nowrap}
+html[lang=en] #top h1{font-size:clamp(32px,6.6vw,100px)}
+@media(max-width:700px){html[lang=en] #top h1{font-size:clamp(28px,9.4vw,46px)!important}#top{height:min(calc(100svh - 64px),720px)}#top h1{align-items:start;padding-top:9vh;font-size:clamp(38px,11.6vw,60px)}#top .a,#top .b{padding-inline:18px;text-align:center}.face{top:55%;width:min(66vw,300px)}}
+/* كيف */
+#how{background:var(--gold);padding:clamp(64px,9vw,130px) 0}
+#how ol{list-style:none;margin:clamp(30px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px)}
+#how li img{width:100%;height:auto;aspect-ratio:627/814;object-fit:cover;border-radius:26px;border:5px solid var(--ink)}#how h3{font-size:clamp(28px,3vw,42px);margin:18px 0 4px}
+@media(max-width:700px){#how ol{grid-template-columns:1fr;gap:34px}#how li img{aspect-ratio:1.1;object-fit:cover}}
+/* العوالم */
+#worlds{background:var(--ink);color:#fff;padding-top:clamp(64px,8vw,110px)}#worlds .in{display:flex;flex-wrap:wrap;align-items:end;gap:14px 60px;padding-bottom:36px}#worlds h2{flex:1 1 380px}#worlds .in p{flex:1 1 320px;max-width:46ch}
+#row{display:flex;height:min(74vh,660px)}.w{flex:1 1 0;position:relative;background-size:cover;background-position:center;transition:flex-grow .45s cubic-bezier(.3,.9,.3,1);overflow:hidden}
+.w[aria-pressed=true]{flex-grow:5.2}.w b{position:absolute;inset-inline-start:22px;bottom:20px;font:400 clamp(34px,4vw,60px)/1 Lalezar,Tajawal,sans-serif;text-shadow:0 3px 0 #0009,0 0 18px #000a;white-space:nowrap;opacity:0;transition:opacity .2s}.w[aria-pressed=true] b{opacity:1;transition-delay:.18s}
+@media(max-width:700px){#row{flex-direction:column;height:940px}.w{background-size:100% auto;background-position:50% 60%}.w[aria-pressed=true]{flex-grow:5}.w b{font-size:26px;bottom:auto;top:50%;transform:translateY(-44%);opacity:1}.w[aria-pressed=true] b{top:auto;bottom:16px;transform:none;font-size:42px}}
+/* الملوك */
+#king{background:#2a0a0e url(img/lava.webp) center bottom/cover;color:#fff;min-height:min(92vh,800px);display:grid;align-items:center;overflow:hidden}
+#king .in{width:100%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px 40px;padding-block:70px 110px}#king p{margin-top:16px;max-width:36ch;font-size:clamp(19px,1.7vw,23px);text-shadow:0 1px 8px #000}
+#king figure{margin:0;position:relative;width:min(100%,460px);justify-self:center;aspect-ratio:1;display:grid;place-items:end center}#king figure img{width:88%;filter:drop-shadow(0 18px 30px #0009)}#king figure svg{position:absolute;top:10%;left:50%;width:31%;transform:translateX(-50%)}
+@media(max-width:700px){#king .in{grid-template-columns:1fr;padding-block:60px 130px}#king figure{width:78%;order:-1}}
+/* الشخصيات */
+#cast{background:var(--orange);padding:clamp(64px,8vw,120px) 0}#cast p{max-width:52ch;margin-top:14px;font-size:clamp(19px,1.7vw,23px)}
+#all{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:clamp(26px,4vw,54px)}#all i{aspect-ratio:1;background:url(img/cast.webp) 0 0/800% 400%;transition:transform .18s}#all i:hover{transform:translateY(-10%) scale(1.12)}
+@media(max-width:700px){#all{grid-template-columns:repeat(4,1fr)}}
+/* الأهل */
+#parents{background:var(--paper);padding:clamp(64px,8vw,120px) 0}#parents dl{margin:clamp(26px,4vw,50px) 0 34px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(30px,6vw,90px)}#parents dl div{border-top:3px solid var(--ink);padding:16px 0 26px}#parents dt{font:400 clamp(25px,2.4vw,33px)/1.2 Lalezar,Tajawal,sans-serif}#parents dd{margin:2px 0 0}#parents a{font-weight:800;text-underline-offset:5px;text-decoration-thickness:3px;text-decoration-color:var(--you)}
+@media(max-width:700px){#parents dl{grid-template-columns:1fr}}
+#end{background:var(--you);text-align:center;padding:clamp(70px,10vw,140px) var(--g)}#end .soon{position:static;display:inline-block;transform:none;margin-top:26px;white-space:normal}
+footer{background:var(--ink);color:#fff;padding:30px 0 calc(34px + env(safe-area-inset-bottom))}footer .in{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}footer a{min-height:44px;display:grid;align-items:center;font-weight:700;text-decoration:none}footer a:hover{color:var(--gold)}footer small{margin-inline-start:auto;direction:ltr}
+/* الصفحات المكتوبة */
+.doc{background:var(--paper);padding:clamp(40px,6vw,80px) 0 90px;min-height:80vh}.doc .in{max-width:860px}.doc h1{font-size:clamp(38px,5vw,60px)}.doc h2{font-size:clamp(23px,2.3vw,29px);line-height:1.3;margin:36px 0 6px}.doc p{margin-bottom:12px}.doc .when{color:#5d5563}.doc ul{margin:0 0 12px;padding-inline-start:24px}.doc li{margin-bottom:6px}
+.doc .sum{background:#d9faf0;border-radius:18px;padding:16px 20px 6px;margin:20px 0}.doc .t{overflow-x:auto;margin:14px 0}.doc table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.6}.doc th,.doc td{border:1px solid #cfc9d3;padding:9px 11px;text-align:start;vertical-align:top}.doc th{background:#f1eef3}
+#mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-weight:800;font-size:21px}#copy{background:var(--ink);color:#fff;border-radius:999px;min-height:42px;padding:3px 20px 0;font-size:16px}
+.doc details{border-top:3px solid var(--ink);padding:12px 0}.doc summary{font-weight:800;cursor:pointer;min-height:36px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<section lang="ar" dir="rtl" id="ar">
-<p class="sw"><a href="#en" lang="en">English</a></p>
-<h1>سياسة الخصوصية للعبة MEvsME</h1>
-<p class="d">تاريخ السريان وآخر تحديث: 30 ديسمبر 2026</p>
+<nav><div class="in"><a class="home" href="#home" aria-label="MEvsME"><img src="img/logo.svg" alt="" width="115" height="44"></a>
+<a class="far" href="#worlds"><span class="ar">العوالم</span><span class="en">Worlds</span></a><a class="far" href="#parents"><span class="ar">للأهل</span><span class="en">For parents</span></a><a href="#support"><span class="ar">الدعم</span><span class="en">Support</span></a>
+<button id="lang" type="button"><span class="ar" lang="en">English</span><span class="en" lang="ar">العربية</span></button></div></nav>
+
+<main id="home">
+<section id="top"><canvas id="play" aria-hidden="true"></canvas>
+<h1><span class="ar"><span class="a">كل حركة تسويها</span><span class="b">ترجع لك وحش</span></span><span class="en"><span class="a">Every move you make</span><span class="b">comes back a monster</span></span></h1>
+<div class="face" aria-hidden="true"><div class="y"><img src="img/me.webp" alt=""></div><div class="m"><img src="img/beast3.webp" alt=""></div></div>
+<svg class="crack" viewBox="0 0 40 800" preserveAspectRatio="none" aria-hidden="true"><path d="M20 -5L30 70L10 150L32 240L8 330L30 420L10 510L32 600L12 690L20 805" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+<span class="soon"><span class="ar">قريباً على آيفون وآيباد وأندرويد</span><span class="en">Coming soon to iPhone, iPad and Android</span></span></section>
+
+<section id="how"><div class="in"><h2><span class="ar">حركتك هي الخطر</span><span class="en">Your moves are the danger</span></h2>
+<ol><li><img src="img/s1.webp" alt="" width="627" height="814" loading="lazy"><h3><span class="ar">اركض</span><span class="en">Run</span></h3><p><span class="ar">اجمع البلورات بإصبع واحد.</span><span class="en">Grab crystals with one finger.</span></p></li>
+<li><img src="img/s2.webp" alt="" width="627" height="814" loading="lazy"><h3><span class="ar">طريقك يلاحقك</span><span class="en">Your path hunts you</span></h3><p><span class="ar">بعد ثواني يمشي وحش على خطواتك نفسها، ويكبر.</span><span class="en">Seconds later a monster walks your exact steps, and grows.</span></p></li>
+<li><img src="img/s3.webp" alt="" width="627" height="814" loading="lazy"><h3><span class="ar">صير أنت الوحش</span><span class="en">Become the monster</span></h3><p><span class="ar">امتلت الحلقة؟ اضغطها، والحين هم اللي يهربون.</span><span class="en">Ring full? Tap it. Now they are the ones running.</span></p></li></ol></div></section>
+
+<section id="worlds"><div class="in"><h2><span class="ar">20 عالم، ولا واحد يشبه الثاني</span><span class="en">20 worlds, no two alike</span></h2><p><span class="ar">400 مرحلة. كل عالم له أرضه وأخطاره وملكه. وإذا تبي تلعب بلا نهاية، عندك 26 ساحة ثانية.</span><span class="en">400 stages. Every world has its own ground, dangers and king. And for endless play, there are 26 more arenas.</span></p></div>
+<div id="row"><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w1.webp)"><b><span class="ar">الصدى</span><span class="en">Echoes</span></b></button><button type="button" class="w" aria-pressed="true" style="background-image:url(img/w3.webp)"><b><span class="ar">الغابة</span><span class="en">The forest</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w5.webp)"><b><span class="ar">السيرك</span><span class="en">The circus</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w8.webp)"><b><span class="ar">العاصفة</span><span class="en">The storm</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w12.webp)"><b><span class="ar">الجفاف</span><span class="en">Drought</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w15.webp)"><b><span class="ar">المصنع</span><span class="en">The factory</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w11.webp)"><b><span class="ar">القلعة</span><span class="en">The castle</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w9.webp)"><b><span class="ar">الموسيقى</span><span class="en">The music</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w14.webp)"><b><span class="ar">المغناطيس</span><span class="en">The magnet</span></b></button><button type="button" class="w" aria-pressed="false" style="background-image:url(img/w18.webp)"><b><span class="ar">أرض النار</span><span class="en">Land of fire</span></b></button></div></section>
+
+<section id="king"><div class="in"><div><h2><span class="ar">آخر كل عالم، ملك ينتظرك</span><span class="en">At the end of each world, a king is waiting</span></h2><p><span class="ar">كل ملك له حركة تخصه. خذ الجماجم البيضا عشان تضربه، وخل طريقك مفتوح.</span><span class="en">Each king has his own moves. Grab the white skulls to hit him, and keep your way out open.</span></p></div>
+<figure><img src="img/beast3.webp" alt="" loading="lazy"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M10 64L4 14L32 36L60 4L88 36L116 14L110 64Z" fill="#ffc400" stroke="#17101c" stroke-width="6" stroke-linejoin="round"/></svg></figure></div></section>
+
+<section id="cast"><div class="in"><h2><span class="ar">مين بيكون أنت؟</span><span class="en">Who will you be?</span></h2><p><span class="ar">32 شخصية جاهزة. أو اصنع شخصيتك من الصفر: عيونها وشعرها وذيلها واسمها عليك.</span><span class="en">32 ready characters. Or build your own from scratch: eyes, hair, tail and name are up to you.</span></p><div id="all" aria-hidden="true"><i style="background-position:0.000% 0.000%"></i><i style="background-position:14.286% 0.000%"></i><i style="background-position:28.571% 0.000%"></i><i style="background-position:42.857% 0.000%"></i><i style="background-position:57.143% 0.000%"></i><i style="background-position:71.429% 0.000%"></i><i style="background-position:85.714% 0.000%"></i><i style="background-position:100.000% 0.000%"></i><i style="background-position:0.000% 33.333%"></i><i style="background-position:14.286% 33.333%"></i><i style="background-position:28.571% 33.333%"></i><i style="background-position:42.857% 33.333%"></i><i style="background-position:57.143% 33.333%"></i><i style="background-position:71.429% 33.333%"></i><i style="background-position:85.714% 33.333%"></i><i style="background-position:100.000% 33.333%"></i><i style="background-position:0.000% 66.667%"></i><i style="background-position:14.286% 66.667%"></i><i style="background-position:28.571% 66.667%"></i><i style="background-position:42.857% 66.667%"></i><i style="background-position:57.143% 66.667%"></i><i style="background-position:71.429% 66.667%"></i><i style="background-position:85.714% 66.667%"></i><i style="background-position:100.000% 66.667%"></i><i style="background-position:0.000% 100.000%"></i><i style="background-position:14.286% 100.000%"></i><i style="background-position:28.571% 100.000%"></i><i style="background-position:42.857% 100.000%"></i><i style="background-position:57.143% 100.000%"></i><i style="background-position:71.429% 100.000%"></i><i style="background-position:85.714% 100.000%"></i><i style="background-position:100.000% 100.000%"></i></div></div></section>
+
+<section id="parents"><div class="in"><h2><span class="ar">للأهل</span><span class="en">For parents</span></h2><dl><div><dt><span class="ar">كل المراحل مجانية</span><span class="en">Every stage is free</span></dt><dd><span class="ar">400 مرحلة تفتحها باللعب، بدون حد يومي ولا اشتراك.</span><span class="en">400 stages that open as you play, with no daily limit and no subscription.</span></dd></div><div><dt><span class="ar">إعلانات قليلة</span><span class="en">Few ads</span></dt><dd><span class="ar">إعلان كل كم مرحلة، وغيره باختيارك عشان مكافأة. وشراء واحد يشيل اللي يقطع اللعب.</span><span class="en">One after every few stages, and others only if you want a reward. One purchase removes the ones that interrupt play.</span></dd></div><div><dt><span class="ar">بدون حساب</span><span class="en">No account</span></dt><dd><span class="ar">ما نطلب اسم ولا إيميل. التقدم محفوظ على الجهاز.</span><span class="en">We ask for no name or email. Progress is saved on the device.</span></dd></div><div><dt><span class="ar">بدون محادثات</span><span class="en">No chat</span></dt><dd><span class="ar">ما أحد يقدر يراسل طفلك داخل اللعبة.</span><span class="en">Nobody can message your child inside the game.</span></dd></div><div><dt><span class="ar">الذهب اختياري</span><span class="en">Gold is optional</span></dt><dd><span class="ar">ينجمع من اللعب، وفيه باقات للي يبي يشتريه.</span><span class="en">You collect it by playing. Packs are there for those who want them.</span></dd></div><div><dt><span class="ar">الشراء بإذنك</span><span class="en">You approve purchases</span></dt><dd><span class="ar">الدفع عن طريق متجر الجهاز. فعّل موافقة الأهل، وما ينشرى شي بدونك.</span><span class="en">Payment goes through the device’s store. Turn on parent approval and nothing is bought without you.</span></dd></div></dl><a href="#privacy"><span class="ar">اقرأ سياسة الخصوصية كاملة</span><span class="en">Read the full privacy policy</span></a></div></section>
+
+<section id="end"><h2><span class="ar">جاهز تواجه نفسك؟</span><span class="en">Ready to face yourself?</span></h2><span class="soon"><span class="ar">قريباً على آيفون وآيباد وأندرويد</span><span class="en">Coming soon to iPhone, iPad and Android</span></span></section>
+</main>
+
+<main id="privacy" class="doc" hidden><div class="in">
+<article class="ar"><h1>سياسة الخصوصية للعبة MEvsME</h1>
+<p class="when">تاريخ السريان وآخر تحديث: 30 ديسمبر 2026</p>
 <h2>أولاً: التعريف بهذه السياسة</h2>
-<p>توضح هذه السياسة البيانات التي تعالجها لعبة MEvsME («اللعبة») على أجهزة iPhone وiPad، وأغراض معالجتها، والجهات التي تصل إليها، وحقوقك بشأنها. ويُقصد بعبارة «نحن» ناشر اللعبة المبيّن اسمه في صفحتها على App Store، وهو المسؤول عن معالجة البيانات الموصوفة هنا.</p>
+<p>توضح هذه السياسة البيانات التي تعالجها لعبة MEvsME («اللعبة») على أجهزة iPhone وiPad وأجهزة Android، وموقعها هذا، وأغراض معالجتها، والجهات التي تصل إليها، وحقوقك بشأنها. ويُقصد بعبارة «نحن» ناشر اللعبة المبيّن اسمه في صفحتها على App Store أو Google Play، وهو المسؤول عن معالجة البيانات الموصوفة هنا.</p>
 <h2>ثانياً: ملخص البيانات</h2>
 <div class="t"><table><tr><th>البيانات</th><th>الغرض</th><th>الجهة</th></tr>
-<tr><td>التقدم والذهب والإعدادات والشخصيات</td><td>حفظ اللعب واستعادته</td><td>جهازك، وحسابك في iCloud</td></tr>
-<tr><td>سجل المشتريات ومعرّف عشوائي</td><td>تأكيد الشراء واستعادته</td><td>Apple وRevenueCat</td></tr>
+<tr><td>التقدم والذهب والإعدادات والشخصيات</td><td>حفظ اللعب واستعادته</td><td>جهازك، وحسابك في iCloud على أجهزة Apple</td></tr>
+<tr><td>سجل المشتريات ومعرّف عشوائي</td><td>تأكيد الشراء واستعادته</td><td>Apple أو Google، وRevenueCat</td></tr>
 <tr><td>بيانات الجهاز والتفاعل مع الإعلان</td><td>عرض الإعلانات وقياسها ومنع الاحتيال</td><td>Unity Ads</td></tr>
-<tr><td>النتائج والنجوم والإنجازات</td><td>لوائح الترتيب</td><td>Apple Game Center</td></tr>
+<tr><td>النتائج والنجوم والإنجازات</td><td>لوائح الترتيب</td><td>Game Center على أجهزة Apple</td></tr>
 <tr><td>إحصاءات اللعب والأخطاء ومعرّف عشوائي</td><td>تحسين اللعبة وإصلاح الأعطال</td><td>TelemetryDeck</td></tr></table></div>
 <p>لا نطلب إنشاء حساب، ولا نطلب اسمك أو رقم هاتفك أو عنوانك، ولا نصل إلى جهات اتصالك أو صورك أو الكاميرا أو الميكروفون أو موقعك الدقيق. ولا نبيع بياناتك.</p>
 <h2>ثالثاً: البيانات المحفوظة على جهازك وفي iCloud</h2>
-<p>يُحفظ تقدمك ورصيدك من الذهب وإعداداتك وشخصياتك، بما فيها أي اسم تكتبه لها، على جهازك. وإذا كانت خدمة iCloud مفعّلة، تُحفظ نسخة من هذه البيانات في حسابك الخاص لتستعيدها على أجهزتك الأخرى. ولا يصل إلينا شيء من هذه البيانات، ويمكنك إيقاف iCloud للعبة من إعدادات الجهاز.</p>
+<p>يُحفظ تقدمك ورصيدك من الذهب وإعداداتك وشخصياتك، بما فيها أي اسم تكتبه لها، على جهازك. وإذا كانت خدمة iCloud مفعّلة، تُحفظ نسخة من هذه البيانات في حسابك الخاص لتستعيدها على أجهزتك الأخرى. وعلى أجهزة Android تبقى هذه البيانات على جهازك، وقد تدخل ضمن النسخة الاحتياطية في حساب Google إذا فعّلتها. ولا يصل إلينا شيء من هذه البيانات، ويمكنك إيقاف iCloud أو النسخ الاحتياطي من إعدادات الجهاز.</p>
 <h2>رابعاً: المشتريات</h2>
-<p>تتولى Apple معالجة الدفع، ولا نطّلع على بيانات بطاقتك. ونستخدم خدمة RevenueCat للتحقق من المشتريات واستعادتها، وتصل إليها بيانات عملية الشراء، ومعرّف عشوائي لا يدل على اسمك، ومعلومات تقنية عن الجهاز، ووقت آخر استخدام. للمزيد: <a href="https://www.revenuecat.com/privacy" rel="noopener">سياسة خصوصية RevenueCat</a>.</p>
+<p>تتولى Apple معالجة الدفع على أجهزتها، وتتولاها Google Play على أجهزة Android، ولا نطّلع على بيانات بطاقتك. ونستخدم خدمة RevenueCat للتحقق من المشتريات واستعادتها، وتصل إليها بيانات عملية الشراء، ومعرّف عشوائي لا يدل على اسمك، ومعلومات تقنية عن الجهاز، ووقت آخر استخدام. للمزيد: <a href="https://www.revenuecat.com/privacy" rel="noopener">سياسة خصوصية RevenueCat</a> و<a href="https://policies.google.com/privacy" rel="noopener">سياسة خصوصية Google</a>.</p>
 <h2>خامساً: الإعلانات</h2>
 <p>تعرض اللعبة إعلانات بين بعض المراحل والجولات، وإعلانات اختيارية مقابل مكافأة داخل اللعبة. وتقدّم هذه الإعلانات شركة Unity، وقد تعالج نوع الجهاز ونظامه ولغته، ومعرّفاً للجهاز أو التطبيق، وعنوان IP والبلد المستنتج منه، وبيانات مشاهدة الإعلان والتفاعل معه، وبيانات الأداء والمشتريات المتصلة بعرض الإعلان.</p><p>وقد ضبطنا الخدمة على طلب إعلانات غير مخصصة، ولا نطلب الإذن بتتبعك عبر تطبيقات الشركات الأخرى ومواقعها. ويؤدي شراء «بدون إعلانات» إلى إيقاف الإعلانات التي تظهر بين الجولات، وتبقى إعلانات المكافأة متاحة باختيارك فقط. للمزيد: <a href="https://unity.com/legal/game-player-app-user-privacy-policy" rel="noopener">سياسة خصوصية Unity للاعبين</a>.</p>
 <h2>سادساً: Game Center</h2>
-<p>إذا سجّلت الدخول إلى Game Center، تُرسل اللعبة نتائجك ونجومك وإنجازاتك إلى Apple لعرضها في لوائح الترتيب، وقد يظهر معها اسم حسابك للاعبين الآخرين وفق إعداداتك لدى Apple. ويمكنك تسجيل الخروج من إعدادات الجهاز. للمزيد: <a href="https://www.apple.com/legal/privacy/" rel="noopener">سياسة خصوصية Apple</a>.</p>
+<p>على أجهزة Apple، إذا سجّلت الدخول إلى Game Center، تُرسل اللعبة نتائجك ونجومك وإنجازاتك إلى Apple لعرضها في لوائح الترتيب، وقد يظهر معها اسم حسابك للاعبين الآخرين وفق إعداداتك لدى Apple. ويمكنك تسجيل الخروج من إعدادات الجهاز. للمزيد: <a href="https://www.apple.com/legal/privacy/" rel="noopener">سياسة خصوصية Apple</a>.</p>
 <h2>سابعاً: إحصاءات اللعب والأخطاء</h2>
 <p>لمعرفة المراحل الصعبة وإصلاح الأعطال، تُرسل اللعبة إحصاءات مثل رقم المرحلة ونتيجتها وسبب الخسارة ومدتها، واستخدام المتجر والإعلانات، وتقييمك لصعوبة المرحلة إن اخترت تقديمه، ونوع الجهاز العام (هاتف أو جهاز لوحي) وسرعة الأداء ورسائل الأخطاء، مقترنة بمعرّف عشوائي يُنشأ على جهازك. ولا تتضمن هذه الإحصاءات اسمك ولا أسماء شخصياتك ولا موقعك، ولا نستخدمها للإعلانات. وتعالجها نيابة عنا خدمة TelemetryDeck. للمزيد: <a href="https://telemetrydeck.com/privacy/" rel="noopener">سياسة خصوصية TelemetryDeck</a>.</p>
 <h2>ثامناً: التنبيهات والتحديثات والتقييم</h2>
-<p>لا تُرسل اللعبة تنبيهات إلا بعد موافقتك، ويُنشئها جهازك محلياً دون إرسال بيانات إلينا، ويمكنك إيقافها من إعدادات اللعبة أو الجهاز. وعند التشغيل تستعلم اللعبة من خوادم Apple عن رقم أحدث إصدار، ويتضمن الطلب معرّف التطبيق ورمز البلد المحدد في جهازك. وقد تعرض Apple نافذة لتقييم اللعبة، ولا يصل إلينا عبر اللعبة ما تختاره فيها.</p>
+<p>لا تُرسل اللعبة تنبيهات إلا بعد موافقتك، ويُنشئها جهازك محلياً دون إرسال بيانات إلينا، ويمكنك إيقافها من إعدادات اللعبة أو الجهاز. وعند التشغيل قد تستعلم اللعبة من خوادم المتجر عن رقم أحدث إصدار، ويتضمن الطلب معرّف التطبيق ورمز البلد المحدد في جهازك. وقد يعرض المتجر نافذة لتقييم اللعبة، ولا يصل إلينا عبر اللعبة ما تختاره فيها.</p>
 <h2>تاسعاً: مراسلتنا</h2>
 <p>إذا راسلتنا، نستخدم عنوان بريدك ومضمون رسالتك للرد عليك ومعالجة طلبك فقط.</p>
 <h2>عاشراً: الأساس النظامي ومشاركة البيانات</h2>
 <p>نعالج البيانات لتقديم اللعبة ومشترياتها، ولمصلحتنا المشروعة في تشغيلها وتحسينها ومنع إساءة استخدامها وتمويلها بإعلانات غير مخصصة، وبناءً على موافقتك متى كانت مطلوبة، وللوفاء بالالتزامات النظامية.</p><p>ولا نشارك البيانات إلا مع الجهات المذكورة في هذه السياسة وللأغراض المبيّنة فيها، أو عندما يُلزمنا النظام بذلك. ونختار مقدمي خدمات تُلزمهم شروطهم وسياساتهم بحماية البيانات حماية لا تقل عما ورد في هذه السياسة. وقد تُعالج البيانات في دول خارج بلدك، منها دول الاتحاد الأوروبي والولايات المتحدة، وفق الضمانات التي تطبقها هذه الجهات.</p>
 <h2>حادي عشر: مدة الاحتفاظ</h2>
-<ul><li>بيانات اللعب على جهازك: حتى تحذف اللعبة. ونسخة iCloud: حتى تحذفها من إعدادات حسابك.</li><li>بيانات المشتريات: ما دامت لازمة لاستعادة مشترياتك وللالتزامات المحاسبية والنظامية.</li><li>إحصاءات اللعب: ما دامت لازمة لتحسين اللعبة، ثم تُحذف أو تبقى في صورة مجمّعة.</li><li>المراسلات: المدة اللازمة لمعالجة طلبك ومتابعته.</li><li>بيانات الإعلانات وGame Center: وفق سياسات Unity وApple.</li></ul>
+<ul><li>بيانات اللعب على جهازك: حتى تحذف اللعبة. ونسخة iCloud: حتى تحذفها من إعدادات حسابك.</li><li>بيانات المشتريات: ما دامت لازمة لاستعادة مشترياتك وللالتزامات المحاسبية والنظامية.</li><li>إحصاءات اللعب: ما دامت لازمة لتحسين اللعبة، ثم تُحذف أو تبقى في صورة مجمّعة.</li><li>المراسلات: المدة اللازمة لمعالجة طلبك ومتابعته.</li><li>بيانات الإعلانات وGame Center: وفق سياسات Unity وApple وGoogle.</li></ul>
 <h2>ثاني عشر: حقوقك وسحب الموافقة</h2>
 <p>يحق لك، وفق النظام المطبّق عليك ومنه نظام حماية البيانات الشخصية في المملكة العربية السعودية واللائحة العامة لحماية البيانات في الاتحاد الأوروبي (GDPR)، أن تطلب الاطلاع على بياناتك أو نسخة منها أو تصحيحها أو حذفها أو تقييد معالجتها، وأن تعترض عليها، وأن تسحب موافقتك في أي وقت.</p><p>لتقديم طلب راسلنا على <a href="mailto:mevsmegame@gmail.com" dir="ltr">mevsmegame@gmail.com</a>. ولأننا لا نعرف هويتك، قد نطلب رقم عملية الشراء لنتمكن من العثور على بياناتك. ونرد خلال 30 يوماً. ويمكنك حذف البيانات المحفوظة على جهازك بحذف اللعبة، ولك أن تتقدم بشكوى إلى الجهة المختصة بحماية البيانات في بلدك.</p>
 <h2>ثالث عشر: خصوصية الأطفال</h2>
-<p>اللعبة مناسبة لأعمار مختلفة. ولا نطلب من الأطفال تقديم اسم أو وسيلة اتصال، ولا توجد في اللعبة محادثة، والإعلانات غير مخصصة. ونوصي أولياء الأمور بتفعيل «طلب الشراء» وقيود المحتوى والخصوصية من إعدادات الجهاز. وإذا كنت ولي أمر وتعتقد أن طفلك زوّدنا ببيانات شخصية، فراسلنا لنحذفها.</p>
+<p>اللعبة مناسبة لأعمار مختلفة. ولا نطلب من الأطفال تقديم اسم أو وسيلة اتصال، ولا توجد في اللعبة محادثة، والإعلانات غير مخصصة. ونوصي أولياء الأمور بتفعيل «طلب الشراء» في المشاركة العائلية من Apple، أو طلب الموافقة على المشتريات في Google Family Link، وقيود المحتوى والخصوصية في إعدادات الجهاز. وإذا كنت ولي أمر وتعتقد أن طفلك زوّدنا ببيانات شخصية، فراسلنا لنحذفها.</p>
 <h2>رابع عشر: أمن البيانات</h2>
 <p>تنتقل البيانات إلى مقدمي الخدمات عبر اتصال مشفّر، ونقتصر على ما يلزم للأغراض المذكورة. ومع ذلك لا توجد وسيلة نقل أو تخزين آمنة بصورة مطلقة.</p>
-<h2>خامس عشر: تعديل السياسة والتواصل</h2>
-<p>قد نحدّث هذه السياسة، وننشر النسخة الجديدة في هذه الصفحة مع تاريخ تحديثها، ونوضح التغييرات الجوهرية في أعلى الصفحة. للاستفسار: <a href="mailto:mevsmegame@gmail.com" dir="ltr">mevsmegame@gmail.com</a>.</p>
-</section>
-<section lang="en" dir="ltr" id="en">
-<p class="sw"><a href="#ar" lang="ar">العربية</a></p>
-<h1>MEvsME Privacy Policy</h1>
-<p class="d">Effective and last updated: 30 December 2026</p>
+<h2>خامس عشر: هذا الموقع</h2>
+<p>لا يستخدم الموقع ملفات تتبع. ويحفظ اختيارك للغة في متصفحك، ويحمّل الخطوط من خدمة Google Fonts فيصل عنوان IP الخاص بك إلى Google عند تحميلها. وتستضيفه خدمة GitHub Pages، وقد تحتفظ بسجلات زيارة تقنية تتضمن عنوان IP.</p>
+<h2>سادس عشر: تعديل السياسة والتواصل</h2>
+<p>قد نحدّث هذه السياسة، وننشر النسخة الجديدة في هذه الصفحة مع تاريخ تحديثها، ونوضح التغييرات الجوهرية في أعلى الصفحة. للاستفسار: <a href="mailto:mevsmegame@gmail.com" dir="ltr">mevsmegame@gmail.com</a>.</p></article>
+<article class="en"><h1>MEvsME Privacy Policy</h1>
+<p class="when">Effective and last updated: 30 December 2026</p>
 <h2>1. About this policy</h2>
-<p>This policy explains what data the game MEvsME (the “Game”) processes on iPhone and iPad, why, who receives it, and what rights you have. “We” means the publisher of the Game named on its App Store page, who is responsible for the processing described here.</p>
+<p>This policy explains what data the game MEvsME (the “Game”) and this website process on iPhone, iPad and Android devices, why, who receives it, and what rights you have. “We” means the publisher of the Game named on its App Store or Google Play page, who is responsible for the processing described here.</p>
 <h2>2. Summary</h2>
 <div class="t"><table><tr><th>Data</th><th>Purpose</th><th>Where it goes</th></tr>
-<tr><td>Progress, gold, settings and characters</td><td>Saving and restoring your game</td><td>Your device and your iCloud account</td></tr>
-<tr><td>Purchase history and a random ID</td><td>Confirming and restoring purchases</td><td>Apple and RevenueCat</td></tr>
+<tr><td>Progress, gold, settings and characters</td><td>Saving and restoring your game</td><td>Your device, and your iCloud account on Apple devices</td></tr>
+<tr><td>Purchase history and a random ID</td><td>Confirming and restoring purchases</td><td>Apple or Google, and RevenueCat</td></tr>
 <tr><td>Device data and ad interactions</td><td>Showing and measuring ads, preventing fraud</td><td>Unity Ads</td></tr>
-<tr><td>Scores, stars and achievements</td><td>Leaderboards</td><td>Apple Game Center</td></tr>
+<tr><td>Scores, stars and achievements</td><td>Leaderboards</td><td>Game Center on Apple devices</td></tr>
 <tr><td>Gameplay statistics, errors and a random ID</td><td>Improving the Game and fixing faults</td><td>TelemetryDeck</td></tr></table></div>
 <p>We do not ask you to create an account or to give your name, phone number or address. We do not access your contacts, photos, camera, microphone or precise location. We do not sell your data.</p>
 <h2>3. Data on your device and in iCloud</h2>
-<p>Your progress, gold, settings and characters, including any name you type for them, are stored on your device. If iCloud is on, a copy is kept in your own iCloud account so that you can restore it on your other devices. None of this reaches us. You can turn iCloud off for the Game in your device settings.</p>
+<p>Your progress, gold, settings and characters, including any name you type for them, are stored on your device. If iCloud is on, a copy is kept in your own iCloud account so that you can restore it on your other devices. On Android they stay on your device, and may be part of your Google account backup if you have turned that on. None of this reaches us. You can turn iCloud or backup off in your device settings.</p>
 <h2>4. Purchases</h2>
-<p>Apple processes payments, and we never see your card details. We use RevenueCat to verify and restore purchases. It receives transaction details, a random ID that does not reveal your name, technical information about the device, and the time of last use. See the <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat privacy policy</a>.</p>
+<p>Apple processes payments on its devices and Google Play on Android devices, and we never see your card details. We use RevenueCat to verify and restore purchases. It receives transaction details, a random ID that does not reveal your name, technical information about the device, and the time of last use. See the <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat privacy policy</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google privacy policy</a>.</p>
 <h2>5. Advertising</h2>
 <p>The Game shows ads between some stages and rounds, and optional ads in return for an in-game reward. Unity provides these ads and may process device type, operating system and language, a device or app identifier, IP address and the country derived from it, ad views and interactions, and performance and purchase data connected with ad delivery.</p><p>We have set the service to request non-personalised ads, and we do not ask for permission to track you across other companies’ apps and websites. Buying “No ads” stops the ads shown between rounds. Reward ads remain available only if you choose them. See <a href="https://unity.com/legal/game-player-app-user-privacy-policy" rel="noopener">Unity’s privacy policy for players</a>.</p>
 <h2>6. Game Center</h2>
-<p>If you are signed in to Game Center, the Game sends your scores, stars and achievements to Apple for the leaderboards. Other players may see your account name with them, depending on your Apple settings. You can sign out in your device settings. See <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple’s privacy policy</a>.</p>
+<p>On Apple devices, if you are signed in to Game Center, the Game sends your scores, stars and achievements to Apple for the leaderboards. Other players may see your account name with them, depending on your Apple settings. You can sign out in your device settings. See <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple’s privacy policy</a>.</p>
 <h2>7. Gameplay statistics and errors</h2>
 <p>To find stages that are too hard and to fix faults, the Game sends statistics such as the stage number, its result, the cause of a loss and its duration, use of the shop and of ads, your rating of a stage’s difficulty if you choose to give one, the general device type (phone or tablet), performance and error messages, together with a random ID created on your device. They do not include your name, your characters’ names or your location, and we do not use them for advertising. TelemetryDeck processes them on our behalf. See the <a href="https://telemetrydeck.com/privacy/" rel="noopener">TelemetryDeck privacy policy</a>.</p>
 <h2>8. Reminders, updates and ratings</h2>
-<p>The Game sends reminders only after you agree. Your device creates them locally without sending us data, and you can turn them off in the Game or in your device settings. When it starts, the Game asks Apple’s servers for the number of the latest version. That request contains the app’s identifier and the country code set on your device. Apple may show a window for rating the Game, and your choice there does not reach us through the Game.</p>
+<p>The Game sends reminders only after you agree. Your device creates them locally without sending us data, and you can turn them off in the Game or in your device settings. When it starts, the Game may ask the store’s servers for the number of the latest version. That request contains the app’s identifier and the country code set on your device. The store may show a window for rating the Game, and your choice there does not reach us through the Game.</p>
 <h2>9. Contacting us</h2>
 <p>If you write to us, we use your email address and message only to reply and to handle your request.</p>
 <h2>10. Legal bases and sharing</h2>
 <p>We process data to provide the Game and its purchases, for our legitimate interests in running, improving, protecting and funding it with non-personalised ads, with your consent where it is required, and to meet legal obligations.</p><p>We share data only with the companies named in this policy and for the purposes stated here, or where the law requires it. We choose providers whose terms and policies commit them to protecting data to at least the standard described in this policy. Data may be processed outside your country, including in the European Union and the United States, under the safeguards those companies apply.</p>
 <h2>11. How long data is kept</h2>
-<ul><li>Game data on your device: until you delete the Game. The iCloud copy: until you delete it in your account settings.</li><li>Purchase data: as long as needed to restore your purchases and to meet accounting and legal obligations.</li><li>Gameplay statistics: as long as needed to improve the Game, then deleted or kept only in aggregate form.</li><li>Messages: as long as needed to handle and follow up your request.</li><li>Advertising and Game Center data: as set out in Unity’s and Apple’s policies.</li></ul>
+<ul><li>Game data on your device: until you delete the Game. The iCloud copy: until you delete it in your account settings.</li><li>Purchase data: as long as needed to restore your purchases and to meet accounting and legal obligations.</li><li>Gameplay statistics: as long as needed to improve the Game, then deleted or kept only in aggregate form.</li><li>Messages: as long as needed to handle and follow up your request.</li><li>Advertising and Game Center data: as set out in the policies of Unity, Apple and Google.</li></ul>
 <h2>12. Your rights and withdrawing consent</h2>
 <p>Under the law that applies to you, including the Saudi Personal Data Protection Law and the EU General Data Protection Regulation (GDPR), you may ask for access to your data, a copy of it, its correction or deletion, or a restriction on its processing. You may object to the processing and withdraw your consent at any time.</p><p>To make a request, write to <a href="mailto:mevsmegame@gmail.com" dir="ltr">mevsmegame@gmail.com</a>. Because we do not know who you are, we may ask for a purchase order number so that we can find your data. We reply within 30 days. You can delete the data on your device by deleting the Game, and you may complain to the data protection authority in your country.</p>
 <h2>13. Children’s privacy</h2>
-<p>The Game is suitable for a range of ages. We do not ask children for a name or contact details, the Game has no chat, and ads are non-personalised. We recommend that parents turn on Ask to Buy and the content and privacy restrictions in the device settings. If you are a parent and believe that your child has given us personal data, write to us and we will delete it.</p>
+<p>The Game is suitable for a range of ages. We do not ask children for a name or contact details, the Game has no chat, and ads are non-personalised. We recommend that parents turn on Ask to Buy in Apple’s Family Sharing, or purchase approvals in Google Family Link, and the content and privacy restrictions in the device settings. If you are a parent and believe that your child has given us personal data, write to us and we will delete it.</p>
 <h2>14. Security</h2>
 <p>Data travels to our providers over an encrypted connection, and we limit it to what the stated purposes need. No method of transfer or storage is completely secure.</p>
-<h2>15. Changes and contact</h2>
-<p>We may update this policy. We post the new version on this page with its date, and describe significant changes at the top of the page. Questions: <a href="mailto:mevsmegame@gmail.com" dir="ltr">mevsmegame@gmail.com</a>.</p>
-</section>
-<script>
-// Opens in the browser's language: Arabic, otherwise English. #ar or #en picks one. Without JavaScript both stay visible.
-(function(){
-  function show(){
-    var h=location.hash.slice(1),l=h==='ar'||h==='en'?h:/^ar/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'ar':'en',r=document.documentElement;
-    ['ar','en'].forEach(function(k){document.getElementById(k).hidden=k!==l});
-    r.lang=l;r.dir=l==='ar'?'rtl':'ltr';
-    document.title=l==='ar'?'سياسة الخصوصية | MEvsME':'Privacy Policy | MEvsME';
-    if(h===l)scrollTo(0,0);
-  }
-  addEventListener('hashchange',show);show();
-})();
-</script>
-</body>
-</html>
+<h2>15. This website</h2>
+<p>The site uses no tracking cookies. It remembers your language choice in your browser, and it loads fonts from Google Fonts, so your IP address reaches Google when they load. It is hosted on GitHub Pages, which may keep technical visit logs that include your IP address.</p>
+<h2>16. Changes and contact</h2>
+<p>We may update this policy. We post the new version on this page with its date, and describe significant changes at the top of the page. Questions: <a href="mailto:mevsmegame@gmail.com" dir="ltr">mevsmegame@gmail.com</a>.</p></article>
+</div></main>
+
+<main id="terms" class="doc" hidden><div class="in">
+<article class="ar"><h1>شروط الاستخدام</h1><p class="when">آخر تحديث: 30 ديسمبر 2026</p>
+<div class="sum"><p>باختصار: العب واستمتع. الشراء اختياري ويتم عن طريق متجر جهازك، والذهب للّعب داخل اللعبة فقط ولا يُستبدل بنقود.</p></div>
+<h2>قبول الشروط</h2><p>باستخدامك لعبة MEvsME فأنت توافق على هذه الشروط. وتنطبق معها <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">اتفاقية الترخيص القياسية من أبل</a> إذا حمّلتها من App Store، و<a href="https://play.google.com/about/play-terms/">شروط خدمة Google Play</a> إذا حمّلتها من Google Play. إذا لم توافق فلا تستخدم اللعبة.</p>
+<h2>الأطفال</h2><p>إذا كان اللاعب دون السن الذي يسمح له بالموافقة على هذه الشروط، فيجب أن يوافق عليها ولي أمره، وهو المسؤول عن المشتريات من جهازه. وننصح بتفعيل موافقة ولي الأمر على المشتريات، من المشاركة العائلية في أبل أو Family Link من Google.</p>
+<h2>حقك في استخدام اللعبة</h2><p>نمنحك حق استخدام اللعبة لنفسك وللاستخدام غير التجاري، على الأجهزة المرتبطة بحسابك في المتجر. لا يُسمح بنسخ اللعبة أو بيعها أو تفكيكها أو تعديلها أو نشر نسخة منها. ويُسمح لك بتصوير لعبك ونشره.</p>
+<h2>بدون إعلانات</h2><ul><li>يُشترى مرة واحدة، ولا يوجد اشتراك.</li><li>يلغي الإعلانات التي تظهر بين الجولات. وإعلانات المكافأة تبقى باختيارك.</li><li>يمكنك استرجاعها على أجهزتك الأخرى التي تستخدم المتجر نفسه والحساب نفسه، من زر «استرجاع المشتريات» في الإعدادات.</li></ul>
+<h2>الذهب</h2><p>الذهب عملة داخل اللعبة. يُجمع باللعب أو يُشترى. لا يُستبدل بنقود، ولا يُنقل بين اللاعبين. وهو محفوظ على جهازك، وعلى أجهزة أبل في iCloud إذا كان مفعّلاً، ولا ينتقل بين آيفون وأندرويد. فإذا حذفت اللعبة أو غيّرت جهازك دون نسخة احتياطية فقد لا يعود.</p>
+<h2>الأسعار والاسترداد</h2><p>يظهر السعر النهائي في نافذة المتجر قبل الدفع. ويعالج طلبات الاسترداد المتجر الذي اشتريت منه: أبل من خلال <a href="https://reportaproblem.apple.com">صفحة الإبلاغ عن مشكلة</a>، وGoogle من خلال <a href="https://play.google.com/store/account/orderhistory">سجل الطلبات</a>.</p>
+<h2>الأكواد</h2><p>قد نوزّع أكواداً مجانية تعطي ذهباً. الأكواد غير مخصصة للبيع، ولها عدد محدود وتاريخ انتهاء، وتسري عليها شروط المتجر.</p>
+<h2>الملكية</h2><p>اسم اللعبة وشعارها ورسومها وشخصياتها وأصواتها وكودها ملك لنا. الشخصيات التي تصنعها داخل اللعبة لك أن تستخدم صورها كما تشاء استخداماً شخصياً.</p>
+<h2>توفر اللعبة</h2><p>نعمل على أن تبقى اللعبة سليمة، لكننا لا نضمن خلوّها من الأخطاء أو عملها دون انقطاع. وقد نضيف محتوى أو نعدّل صعوبة المراحل في التحديثات. ولا نتحمل الأضرار غير المباشرة الناتجة عن استخدامها، بالقدر الذي يسمح به النظام. لا ينقص شيء هنا من حقوقك كمستهلك.</p>
+<h2>الصحة</h2><p>في اللعبة وميض وحركة سريعة. إذا كان لديك أو لدى طفلك حساسية من الضوء أو تاريخ مع الصرع، فاستشر طبيباً قبل اللعب، وتوقف فوراً إذا شعرت بدوار أو تعب.</p>
+<h2>النظام المطبّق</h2><p>تخضع هذه الشروط لأنظمة المملكة العربية السعودية، دون المساس بأي حقوق إلزامية يمنحها لك نظام بلدك.</p>
+<h2>التغييرات والتواصل</h2><p>قد نحدّث هذه الشروط وننشرها هنا مع تاريخها. الناشر: <span data-f="studio"></span>. للتواصل: <span data-f="email"></span></p></article>
+<article class="en"><h1>Terms of use</h1><p class="when">Last updated: 30 December 2026</p>
+<div class="sum"><p>In short: play and enjoy. Buying is optional and goes through your device’s store, and gold is for use inside the game only, with no cash value.</p></div>
+<h2>Accepting these terms</h2><p>By using MEvsME you agree to these terms. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard licence agreement</a> applies together with them if you got the game from the App Store, and the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> if you got it from Google Play. If you do not agree, please do not use the game.</p>
+<h2>Children</h2><p>If the player is too young to agree to these terms, a parent or guardian must agree for them and is responsible for purchases on the device. We recommend turning on parent approval for purchases, in Apple’s Family Sharing or Google Family Link.</p>
+<h2>Your right to use the game</h2><p>We give you the right to use the game for yourself, for non-commercial use, on devices linked to your store account. You may not copy, sell, take apart, modify or republish the game. You are welcome to record your play and share it.</p>
+<h2>No ads</h2><ul><li>It is bought once. There is no subscription.</li><li>It removes the ads shown between rounds. Reward ads stay available if you choose them.</li><li>You can restore it on your other devices that use the same store and the same account, using “Restore purchases” in the settings.</li></ul>
+<h2>Gold</h2><p>Gold is a currency inside the game. You collect it by playing, or buy it. It has no cash value, cannot be exchanged for money and cannot be passed between players. It is saved on your device, and in iCloud on Apple devices if iCloud is on, and it does not move between iPhone and Android. It may not come back if you delete the game or change devices without a backup.</p>
+<h2>Prices and refunds</h2><p>The store’s window shows the final price before you pay. The store you bought from handles refund requests: Apple through its <a href="https://reportaproblem.apple.com">Report a Problem page</a>, and Google through your <a href="https://play.google.com/store/account/orderhistory">order history</a>.</p>
+<h2>Codes</h2><p>We may hand out free codes that give gold. Codes are not for sale, are limited in number, expire, and follow the store’s terms.</p>
+<h2>Ownership</h2><p>The game’s name, logo, art, characters, sounds and code belong to us. You may use pictures of the characters you make in the game for any personal purpose.</p>
+<h2>Availability</h2><p>We work to keep the game in good shape, but we do not promise that it is free of errors or always available. Updates may add content or adjust stage difficulty. As far as the law allows, we are not liable for indirect damage from using the game. Nothing here reduces your rights as a consumer.</p>
+<h2>Health</h2><p>The game has flashes and fast movement. If you or your child are sensitive to light or have a history of epilepsy, ask a doctor before playing, and stop at once if you feel dizzy or unwell.</p>
+<h2>Governing law</h2><p>These terms are governed by the laws of the Kingdom of Saudi Arabia, without affecting any mandatory rights your own country’s law gives you.</p>
+<h2>Changes and contact</h2><p>We may update these terms and will post them here with their date. Publisher: <span data-f="studio"></span>. Contact: <span data-f="email"></span></p></article>
+</div></main>
+
+<main id="support" class="doc" hidden><div class="in">
+<h1><span class="ar">الدعم</span><span class="en">Support</span></h1>
+<p class="when"><span class="ar">راسلنا، واكتب نوع جهازك ورقم إصدار اللعبة ووش صار معك.</span><span class="en">Write to us with your device model, the game version and what happened.</span></p>
+<div class="sum"><p id="mail"><span data-f="email" dir="ltr"></span><button type="button" id="copy" hidden><span class="ar">نسخ</span><span class="en">Copy</span></button></p></div>
+<div id="faq"></div>
+</div></main>
+
+<footer><div class="in"><a href="#home"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="#privacy"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></a><a href="#terms"><span class="ar">شروط الاستخدام</span><span class="en">Terms of use</span></a><a href="#support"><span class="ar">الدعم</span><span class="en">Support</span></a><small>© 2026 MEvsME</small></div></footer>
+<script>{
+const SITE={studio:'MEvsME',email:'mevsmegame@gmail.com',ads:'Unity Ads'},$=i=>document.getElementById(i),two=(a,e)=>`<span class="ar">${a}</span><span class="en">${e}</span>`,root=document.documentElement;
+document.querySelectorAll('[data-f]').forEach(e=>{const v=SITE[e.dataset.f];if(e.dataset.f==='email')e.innerHTML=`<a href="mailto:${v}" dir="ltr">${v}</a>`;else e.textContent=v});
+$('faq').innerHTML=[['شريت «بدون إعلانات» وما اختفت','افتح الإعدادات داخل اللعبة واضغط «استرجاع المشتريات»، وتأكد إنك داخل بنفس حساب المتجر اللي شريت منه وإن الإنترنت شغال. لو ما اختفت راسلنا.','I bought “No ads” but ads still show','Open the settings inside the game and tap “Restore purchases”. Check that you are signed in with the same store account you bought it with, and that you are online. If they still show, write to us.'],['غيّرت جهازي، هل يرجع كل شي؟','إيه، على آيفون وآيباد يرجع لك التقدم والذهب والشخصيات من iCloud إذا دخلت بنفس الحساب. وعلى الأندرويد يعتمد على النسخة الاحتياطية في جهازك. و«بدون إعلانات» يرجع من «استرجاع المشتريات».','I changed devices. Does everything come back?','Yes. On iPhone and iPad, your progress, gold and characters come back from iCloud when you use the same account. On Android it depends on your device backup. “No ads” comes back with “Restore purchases”.'],['وين أكتب الكود؟','في المتجر داخل اللعبة، زر «عندك كود ذهب؟» في قسم الذهب.','Where do I enter a code?','In the shop inside the game, use the code button in the gold section.'],['أبي أسترجع مبلغ شراء','المتجر اللي شريت منه هو اللي يعالج الطلب. أبل: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>، وقوقل: <a href="https://play.google.com/store/account/orderhistory">سجل الطلبات في Google Play</a>','I want a refund','The store you bought from handles the request. Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Google: <a href="https://play.google.com/store/account/orderhistory">your Google Play order history</a>.'],['طفلي شرى بالغلط','اطلب الاسترداد من نفس المتجر، وفعّل موافقة الأهل على الشراء: «طلب الشراء» في المشاركة العائلية من أبل، أو Family Link من قوقل.','My child bought something by mistake','Ask the same store for a refund, and turn on parent approval for purchases: “Ask to Buy” in Apple’s Family Sharing, or Google Family Link.']].map(([a,b,c,d],i)=>`<details${i?'':' open'}><summary>${two(a,c)}</summary><p>${two(b,d)}</p></details>`).join('');
+$('copy').hidden=false;$('copy').onclick=()=>navigator.clipboard?.writeText(SITE.email).then(()=>{$('copy').innerHTML=two('انتسخ','Copied')}).catch(()=>{});
+// العوالم: اللمس أو المرور يفتح العالم
+const ws=[...document.querySelectorAll('.w')],open=b=>ws.forEach(w=>w.setAttribute('aria-pressed',w===b));ws.forEach(w=>{w.onclick=()=>open(w);w.onpointerenter=e=>e.pointerType==='mouse'&&open(w);w.onfocus=()=>open(w)});
+// اللغة والصفحات: #privacy و #privacy-en
+const PAGES=['home','privacy','terms','support'];let lang='ar';try{lang=localStorage.getItem('site-lang')||(/^ar/i.test(navigator.language)?'ar':'en')}catch{}
+function speak(l,keep){lang=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';if(keep)try{localStorage.setItem('site-lang',l)}catch{}}
+function route(){let h=location.hash.slice(1);if(/-(en|ar)$/.test(h)){speak(h.slice(-2));h=h.slice(0,-3)}const p=PAGES.includes(h)?h:'home',swap=$(p).hidden;for(const q of PAGES)$(q).hidden=q!==p;const e=p==='home'&&h&&h!=='home'&&$(h);if(e)e.scrollIntoView({behavior:swap?'instant':'auto'});else if(swap||!h||h==='home')scrollTo({top:0,behavior:'instant'});fit()}
+// الواجهة تنلعب: الكرة تتبع إصبعك، والوحوش تمشي طريقك بعدك
+const cv=$('play'),c=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,im=n=>Object.assign(new Image(),{src:`img/${n}.webp`}),ME=im('me'),MB=[im('beast1'),im('beast2'),im('beast3')],GAP=[110,215,330],SZ=[54,68,86];
+let W=0,H=0,p={x:0,y:0},aim=null,idle=9,rec=[],T=0,on=true,last=0,acc=0;
+const auto=q=>({x:W*(.5+.4*Math.sin(q*.62)),y:H*(.5+.36*Math.sin(q*.93+.7))});
+function fit(){const r=cv.getBoundingClientRect();if(!r.width)return;const d=Math.min(2,devicePixelRatio||1);if(W!==r.width||H!==r.height){W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);rec=[];for(let i=0;i<360;i++)rec.push(auto((i-360)/60));p=auto(0);T=0}draw()}
+function step(){T+=1/60;idle+=1/60;const a=idle<2.5&&aim?aim:auto(T),k=idle<2.5?.22:.06;p.x+=(a.x-p.x)*k;p.y+=(a.y-p.y)*k;rec.push({x:p.x,y:p.y});if(rec.length>380)rec.shift()}
+function draw(){if(!W)return;c.clearRect(0,0,W,H);const n=rec.length;c.lineCap='round';c.lineWidth=5;c.setLineDash([.1,15]);c.strokeStyle='#17101c80';c.beginPath();rec.slice(-330).forEach((q,i)=>i?c.lineTo(q.x,q.y):c.moveTo(q.x,q.y));c.stroke();c.setLineDash([]);
+  GAP.forEach((g,i)=>{const q=rec[n-g],z=SZ[i];if(q)c.drawImage(MB[i],q.x-z/2,q.y-z/2,z,z)});c.fillStyle='#fff';c.beginPath();c.arc(p.x,p.y,30,0,7);c.fill();c.strokeStyle='#17101c';c.lineWidth=5;c.stroke();c.drawImage(ME,p.x-23,p.y-23,46,46)}
+$('top').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();aim={x:e.clientX-r.left,y:e.clientY-r.top};idle=0});$('top').addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();aim={x:e.clientX-r.left,y:e.clientY-r.top};idle=0});
+new IntersectionObserver(q=>{on=q[0].isIntersecting;last=0}).observe(cv);addEventListener('resize',fit);
+const loop=now=>{requestAnimationFrame(loop);if(!on||calm&&idle>2.5||document.hidden){last=now;return}acc+=Math.min(.1,(now-(last||now))/1000);last=now;while(acc>=1/60){step();acc-=1/60}draw()};
+speak(lang);$('lang').onclick=()=>{speak(lang==='ar'?'en':'ar',1);fit()};addEventListener('hashchange',route);route();for(const i of[ME,...MB])i.onload=draw;requestAnimationFrame(loop);
+}</script>
+</body></html>

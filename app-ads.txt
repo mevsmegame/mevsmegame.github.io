@@ -1,0 +1,1 @@
+# Unity gives you these lines: Unity Ads Monetization dashboard, then app-ads.txt. Paste them below this line, one per line.
